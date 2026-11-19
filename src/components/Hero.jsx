@@ -134,7 +134,7 @@ export default function Hero() {
                   skills: [<span className="text-amber-300">"React"</span>, <span className="text-amber-300">"JavaScript"</span>, <span className="text-amber-300">"CSS"</span>],
                 </p>
                 <p className="pl-4">
-                  backendLearning: [<span className="text-cyan-300">"Node.js"</span>, <span className="text-cyan-300">"Express"</span>, <span className="text-cyan-300">"MongoDB"</span>],
+                  backend: [<span className="text-cyan-300">"Node.js"</span>, <span className="text-cyan-300">"Express"</span>, <span className="text-cyan-300">"MongoDB"</span>],
                 </p>
                 <p className="pl-4">
                   status: <span className="text-cyan-400">"Ready to contribute"</span>

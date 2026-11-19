@@ -52,7 +52,7 @@ export default function Navbar() {
           </div>
 
           {/* Center Column: Perfectly Centered Desktop Navigation */}
-          <div className="hidden md:flex items-center justify-center flex-1 mx-2">
+          <div className="hidden md:flex items-center justify-center flex-1 mx-4">
             <nav className="flex items-center gap-1 bg-slate-900/80 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-md shadow-lg">
               {navLinks.map((link) => (
                 <a

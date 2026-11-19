@@ -1,9 +1,9 @@
 export const personalInfo = {
   name: "Faaz",
   role: "MERN Stack Developer",
-  subRole: "Full Stack Developer Learner",
-  tagline: "Building responsive, user-centric web applications with React, JavaScript, and modern CSS — currently mastering Node.js, Express & MongoDB.",
-  bio: "I am a dedicated MERN Stack Developer based in Kerala, India. I have built a strong foundation in modern frontend technologies including HTML, CSS, JavaScript, React, Redux Toolkit, Formik, and Yup. I am actively expanding my skill set into backend development with Node.js, Express.js, and MongoDB to build end-to-end full-stack web solutions.",
+  subRole: "Full Stack MERN Developer",
+  tagline: "Building responsive, user-centric web applications with React, JavaScript, and modern CSS — proficient in Node.js, Express & MongoDB.",
+  bio: "I am a dedicated MERN Stack Developer based in Kerala, India. I have built a strong foundation in modern frontend technologies including HTML, CSS, JavaScript, React, Redux Toolkit, Formik, and Yup, combined with backend proficiency in Node.js, Express.js, and MongoDB to build end-to-end full-stack web solutions.",
   location: "Kerala, India",
   status: "Open for MERN Stack Internships & Entry-Level Roles",
   email: "faazahamed86@gmail.com",
@@ -37,15 +37,15 @@ export const skillsData = [
   {
     category: "Backend Development",
     icon: "Server",
-    badge: "Currently Learning 🚀",
-    badgeColor: "text-purple-400 bg-purple-500/10 border-purple-500/20",
+    badge: "Proficient",
+    badgeColor: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
     skills: ["Node.js", "Express.js", "REST APIs", "HTTP & Middleware", "JWT Authentication"]
   },
   {
     category: "Database & Storage",
     icon: "Database",
-    badge: "Currently Learning 🚀",
-    badgeColor: "text-purple-400 bg-purple-500/10 border-purple-500/20",
+    badge: "Proficient",
+    badgeColor: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
     skills: ["MongoDB", "Mongoose ODM", "JSON / LocalStorage", "CRUD Operations"]
   },
   {
@@ -95,12 +95,12 @@ export const projectsData = [
 
 export const learningJourney = [
   {
-    period: "Phase 3 • Currently Active 🚀",
+    period: "Phase 3 • Completed",
     title: "Node.js, Express & Backend Architecture",
-    type: "In Progress",
-    description: "Actively building server-side applications using Node.js and Express. Learning RESTful API endpoints, routing, middleware functions, and database connectivity with MongoDB & Mongoose.",
+    type: "Mastered",
+    description: "Mastered server-side application development using Node.js and Express. Built RESTful API endpoints, routing, middleware functions, and database connectivity with MongoDB & Mongoose.",
     topics: ["Node.js Basics & NPM", "Express.js Routing & Middleware", "MongoDB Schemas & Mongoose", "REST API Development"],
-    statusColor: "border-purple-500 bg-purple-500/10 text-purple-300"
+    statusColor: "border-cyan-500 bg-cyan-500/10 text-cyan-300"
   },
   {
     period: "Phase 2 • Completed",

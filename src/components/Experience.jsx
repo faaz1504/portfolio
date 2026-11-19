@@ -17,7 +17,7 @@ export default function Experience() {
             Experience & Skill Progress
           </h2>
           <p className="text-base sm:text-lg text-slate-400 max-w-2xl">
-            A breakdown of my completed developer milestones versus my active backend learning goals.
+            A breakdown of my completed developer milestones across frontend engineering and backend architecture.
           </p>
         </div>
 

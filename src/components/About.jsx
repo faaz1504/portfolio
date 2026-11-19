@@ -34,8 +34,8 @@ export default function About() {
                   <Code2 className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-white">MERN Stack Learner</h3>
-                  <p className="text-xs text-slate-400">Frontend Master & Backend Aspirant</p>
+                  <h3 className="text-lg font-bold text-white">MERN Stack Developer</h3>
+                  <p className="text-xs text-slate-400">Frontend & Backend Engineering</p>
                 </div>
               </div>
 
@@ -50,7 +50,7 @@ export default function About() {
                 </div>
                 <div className="flex items-center gap-3 text-sm text-slate-300">
                   <BookOpen className="w-4 h-4 text-indigo-400 shrink-0" />
-                  <span>Currently learning <strong className="text-white">Node.js, Express & MongoDB</strong></span>
+                  <span>Proficient in <strong className="text-white">Node.js, Express & MongoDB</strong></span>
                 </div>
               </div>
             </div>
@@ -70,13 +70,13 @@ export default function About() {
           <div className="lg:col-span-7 space-y-6">
             <div className="space-y-4 text-slate-300 text-base leading-relaxed">
               <p>
-                Hello! I'm <strong className="text-white">{personalInfo.name}</strong>, a MERN Stack Developer learner based in <strong className="text-cyan-400">Kerala, India</strong>. My passion lies in building intuitive, responsive web applications that solve real-world problems.
+                Hello! I'm <strong className="text-white">{personalInfo.name}</strong>, a MERN Stack Developer based in <strong className="text-cyan-400">Kerala, India</strong>. My passion lies in building intuitive, responsive web applications that solve real-world problems.
               </p>
               <p>
                 I have developed solid practical experience with frontend technologies including <span className="text-cyan-300 font-semibold">React, JavaScript, and CSS</span>.
               </p>
               <p>
-                Currently, I am actively expanding my capabilities into full-stack development by learning <span className="text-cyan-400 font-semibold">Node.js, Express.js, MongoDB, and REST API design</span>. I am excited to join an innovative team where I can apply my frontend skills and grow into a full-fledged MERN Engineer.
+                Having mastered backend architecture with <span className="text-cyan-400 font-semibold">Node.js, Express.js, MongoDB, and REST API design</span>, I am excited to join an innovative team where I can apply my end-to-end full-stack development skills.
               </p>
             </div>
 
