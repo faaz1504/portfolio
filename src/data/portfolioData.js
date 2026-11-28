@@ -7,7 +7,7 @@ export const personalInfo = {
   location: "Kerala, India",
   status: "Open for MERN Stack Internships & Entry-Level Roles",
   email: "faazahamed86@gmail.com",
-  github: "https://github.com",
+  github: "https://github.com/faaz1504",
   linkedin: "https://linkedin.com",
   resumeUrl: "#"
 };
@@ -65,7 +65,7 @@ export const projectsData = [
     description: "A personal finance application for logging income and expenses, featuring category breakdowns, form validation, and persistent state management.",
     tags: ["React", "Bootstrap", "Redux", "LocalStorage"],
     image: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/faaz1504/Expense-Tracker",
     liveUrl: "https://expense-tracker-qi7o.vercel.app/",
     featured: true
   },
@@ -76,8 +76,8 @@ export const projectsData = [
     description: "A modern online store featuring product catalog filtering, search, interactive cart management, and a responsive shopping layout.",
     tags: ["React", "Bootstrap", "Redux"],
     image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
-    githubUrl: "https://github.com",
-    liveUrl: "https://e-commerce-faazahamed86-7339.vercel.app/",
+    githubUrl: "https://github.com/faaz1504/e-commerce",
+    liveUrl: "https://e-commerce-git-main-faazahamed86-7339.vercel.app/",
     featured: true
   }
 ];
