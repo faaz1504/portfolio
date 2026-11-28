@@ -79,17 +79,6 @@ export const projectsData = [
     githubUrl: "https://github.com",
     liveUrl: "https://e-commerce-faazahamed86-7339.vercel.app/",
     featured: true
-  },
-  {
-    id: "GoCart",
-    title: "GoCart",
-    category: "React Project",
-    description: "An interactive shopping cart application demonstrating real-time cart item addition, quantity adjustments, and total price calculation.",
-    tags: ["React", "Bootstrap", "Redux"],
-    image: "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80",
-    githubUrl: "https://github.com",
-    liveUrl: "https://go-cart-sable-nu.vercel.app/",
-    featured: true
   }
 ];
 
